@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Тариф «VIP» — запись на базовый курс</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="vip.css?v=2">
+</head>
+<body>
+
+  <div class="tariff">
+    <div class="header-top">
+      <a href="tariff.html" class="home-btn">🏠</a>
+      <div class="badge">Тариф «VIP»</div>
+    </div>
+
+    <h1 class="title" id="tariff-title">“VIP”</h1>
+    <p class="subtitle" id="tariff-subtitle">третий тариф базового курса по макияжу</p>
+
+    <div class="meta">
+      <span class="meta-item"><b>ДЛИТЕЛЬНОСТЬ:</b> <span id="meta-duration">7 дней + 1 месяц наставничества</span></span>
+      <span class="meta-item"><b>КОЛ-ВО ОТРАБОТОК:</b> <span id="meta-practice">16</span></span>
+    </div>
+
+    <div class="program" id="program-list">
+      <div class="module">
+        <h3 class="module-title">— База.</h3>
+        <p class="module-desc">Типы кожи, тона, консилеры, подготовка лица, гигиена.</p>
+      </div>
+      <div class="module">
+        <h3 class="module-title">— Дневной макияж.</h3>
+        <p class="module-desc">Естественный образ, акцент на одну зону.</p>
+      </div>
+      <div class="module">
+        <h3 class="module-title">— Вечерний макияж.</h3>
+        <p class="module-desc">Стрелки, стрейлинг, работа с тенями, техника растушевки.</p>
+      </div>
+      <div class="module">
+        <h3 class="module-title">— Свадебный макияж.</h3>
+        <p class="module-desc">Долгосрочная стойкость, работа с невестой, подбор образа под платье.</p>
+      </div>
+      <div class="module">
+        <h3 class="module-title">— Работа с клиентом.</h3>
+        <p class="module-desc">Как выявить запрос, диалог, организация рабочего места, стерилизация, основы ценообразования.</p>
+      </div>
+      <div class="module">
+        <h3 class="module-title">— Продвижение мастера.</h3>
+        <p class="module-desc">Оформление соцсетей, портфолио, ценообразование, привлечение первых клиентов.</p>
+      </div>
+      <div class="module">
+        <h3 class="module-title">— База + дневной + вечерний (углубление и повторение).</h3>
+        <p class="module-desc">Повторение базовых тем под присмотром мастера, отработка на моделях, разбор ошибок.</p>
+      </div>
+      <div class="module">
+        <h3 class="module-title">— Сложные образы для видео и Reels.</h3>
+        <p class="module-desc">Макияж для videосъёмки, учёт освещения, текстуры, стойкость в кадре.</p>
+      </div>
+      <div class="module">
+        <h3 class="module-title">— Смоки айс.</h3>
+        <p class="module-desc">Техника растушевки теней, стрелочный вариант, работа с темными тонами и блестками.</p>
+      </div>
+      <div class="module">
+        <h3 class="module-title">— Цветотипы и сложные сочетания.</h3>
+        <p class="module-desc">Определение цветотипа клиента, подбор палитры теней и помады, колористика.</p>
+      </div>
+      <div class="module">
+        <h3 class="module-title">— Свадебный стойкий макияж.</h3>
+        <p class="module-desc">Максимальная стойкость makeup для свадьбы, работа с невестой, подбор под платье и причёску.</p>
+      </div>
+      <div class="module">
+        <h3 class="module-title">— Бизнес. Формирование цен, упаковка профиля, первые записи.</h3>
+        <p class="module-desc">Как составить прайс-лист, оформить соцсети, привлечь первых клиентов.</p>
+      </div>
+      <div class="module">
+        <h3 class="module-title">— Наставничество (3 месяца личной работы онлайн).</h3>
+        <p class="module-desc">Разбор работ, коррекция ошибок, помощь с первыми клиентами.</p>
+      </div>
+    </div>
+
+    <div class="bonuses">
+      <div class="bonus-title">БОНУСЫ ❤️‍🔥</div>
+      <ul class="bonus-list" id="bonus-list">
+        <li class="bonus-item">методическое пособие + презентация со всей теорией</li>
+        <li class="bonus-item">чек-лист косметики</li>
+        <li class="bonus-item">скидка 10 % на закупку материалов</li>
+        <li class="bonus-item">подарочный бокс от меня</li>
+        <li class="bonus-item">гайд по съёмке и обработке фото</li>
+        <li class="bonus-item">4 дополнительные отработки на моделях в течение 3 месяцев наставничества</li>
+        <li class="bonus-item">урок по Локонам (секреты стойких локонов)</li>
+      </ul>
+    </div>
+
+    <!-- Кнопка открытия формы записи -->
+    <button class="btn btn-open" id="openForm">Записаться на тариф</button>
+
+    <p class="quick-note">Или напишите напрямую:</p>
+    <div class="quick-contacts">
+      <a href="https://t.me/+79279981061" class="quick-link" target="_blank" rel="noopener">Telegram</a>
+    </div>
+  </div>
+
+  <!-- ---------- Модальная форма записи ---------- -->
+  <div class="modal" id="bookingModal" aria-hidden="true">
+    <div class="modal-backdrop" id="closeModal"></div>
+    <div class="modal-card">
+      <button class="modal-close" id="closeModalBtn" aria-label="Закрыть">×</button>
+
+      <div class="modal-header">
+        <h2 class="modal-title">Оформление записи</h2>
+        <p class="modal-sub">Выберите дату и время — я свяжусь с вами для подтверждения записи на тариф «VIP»</p>
+      </div>
+
+      <!-- Форма -->
+      <form id="bookingForm">
+        <!-- Скрытое поле с выбранным тарифом -->
+        <input type="hidden" name="tariff" id="form-tariff" value="vip">
+
+        <div class="form-group">
+          <label class="form-label">Имя <span class="req">*</span></label>
+          <input type="text" name="name" class="form-input" placeholder="Анастасия" required autocomplete="off">
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Телефон <span class="req">*</span></label>
+          <input type="tel" name="phone" class="form-input" placeholder="+7 (___) ___ __ __" required autocomplete="off">
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Email</label>
+          <input type="email" name="email" class="form-input" placeholder="anna@example.com" autocomplete="off">
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">Дата <span class="req">*</span></label>
+            <input type="date" name="date" class="form-input" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Время <span class="req">*</span></label>
+            <select name="time" class="form-select" required>
+              <option value="">Выберите время</option>
+            </select>
+            <p class="time-hint">Серые слоты уже забронированы</p>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Комментарий</label>
+          <textarea name="comment" class="form-textarea" rows="3" placeholder="Есть вопросы или пожелания?"></textarea>
+        </div>
+
+        <div class="form-group form-check">
+          <input type="checkbox" name="agree" class="form-checkbox" required>
+          <label class="form-check-label">
+            Я согласен на обработку персональных данных
+          </label>
+        </div>
+
+        <button type="submit" class="btn btn-submit" id="submitBtn">Отправить заявку</button>
+        <button type="button" class="btn btn-outline" id="backToTariffs">Выбрать другой тариф</button>
+      </form>
+
+      <!-- Успешная отправка -->
+      <div class="modal-success" id="successScreen" hidden>
+        <div class="success-icon">✅</div>
+        <h3 class="success-title">Заявка принята!</h3>
+        <p class="success-desc">Спасибо за запись на тариф «VIP». Я свяжусь с вами по указанному телефону в ближайшее время.</p>
+        <div class="booked-table-section" id="bookedTableSection">
+          <h3 class="booked-title">Занятые слоты</h3>
+          <table class="booked-table">
+            <thead>
+              <tr><th>Дата</th><th>Время</th><th>Тариф</th></tr>
+            </thead>
+            <tbody id="bookedTableBody"></tbody>
+          </table>
+        </div>
+        <button class="btn btn-outline" id="closeSuccess">Записать ещё одного</button>
+        <p class="success-quick">Или напишите мне: <a href="https://t.me/+79279981061" target="_blank" rel="noopener">Telegram</a></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="vip.js?v=2"></script>
+</body>
+</html>

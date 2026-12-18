@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Тарифы — запись на базовый курс визажа</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="tariff.css?v=4">
+</head>
+<body>
+
+  <div class="tariff">
+    <div class="header-top">
+      <a href="index.html" class="home-btn">🏠</a>
+      <div class="badge">Выбор тарифа</div>
+    </div>
+
+    <h1 class="title" id="tariff-title">“START”</h1>
+    <p class="subtitle" id="tariff-subtitle">базовый курс визажа</p>
+
+    <!-- Селектор тарифов -->
+    <div class="tariff-switch" role="radiogroup" aria-label="Выбор тарифа">
+      <button class="tariff-btn active" data-tariff="smart" id="btn-smart" role="radio" aria-checked="true">Smart</button>
+      <button class="tariff-btn" data-tariff="pro" id="btn-pro" role="radio" aria-checked="false">Pro</button>
+      <button class="tariff-btn vip-btn" data-tariff="vip" id="btn-vip" role="radio" aria-checked="false">VIP</button>
+    </div>
+
+    <div class="meta">
+      <span class="meta-item"><b>ДЛИТЕЛЬНОСТЬ:</b> <span id="meta-duration">3 дня</span></span>
+      <span class="meta-item"><b>КОЛ-ВО ОТРАБОТОК:</b> <span id="meta-practice">6</span></span>
+    </div>
+
+    <div class="program" id="program-list">
+      <div class="module">
+        <h3 class="module-title">— База.</h3>
+        <p class="module-desc">Типы кожи, тона, консилеры, подготовка лица, гигиена.</p>
+      </div>
+      <div class="module">
+        <h3 class="module-title">— Дневной макияж.</h3>
+        <p class="module-desc">Естественный образ, акцент на одну зону.</p>
+      </div>
+      <div class="module">
+        <h3 class="module-title">— Лёгкий вечерний.</h3>
+        <p class="module-desc">Простые техники для глаз и губ.</p>
+      </div>
+      <div class="module">
+        <h3 class="module-title">— Работа с клиентом.</h3>
+        <p class="module-desc">Как выявить запрос, диалог, организация рабочего места, стерилизация, основы ценообразования.</p>
+      </div>
+    </div>
+
+    <div class="bonuses">
+      <div class="bonus-title">БОНУСЫ ❤️‍🔥</div>
+      <ul class="bonus-list" id="bonus-list">
+        <li class="bonus-item">чек лист нужной косметики</li>
+        <li class="bonus-item">подарочный бокс от меня</li>
+        <li class="bonus-item">на связи с вами в первое время</li>
+      </ul>
+    </div>
+
+    <!-- Кнопка открытия формы записи -->
+    <button class="btn btn-open" id="openForm">Записаться на тариф</button>
+
+    <p class="quick-note">Или напишите напрямую:</p>
+    <div class="quick-contacts">
+      <a href="https://t.me/+79279981061" class="quick-link" target="_blank" rel="noopener">Telegram</a>
+    </div>
+  </div>
+
+  <!-- ---------- Модальная форма записи ---------- -->
+  <div class="modal" id="bookingModal" aria-hidden="true">
+    <div class="modal-backdrop" id="closeModal"></div>
+    <div class="modal-card">
+      <button class="modal-close" id="closeModalBtn" aria-label="Закрыть">×</button>
+
+      <div class="modal-header">
+        <h2 class="modal-title">Оформление записи</h2>
+        <p class="modal-sub">Выберите тариф, дату и время — я свяжусь с вами для подтверждения</p>
+      </div>
+
+      <!-- Форма -->
+      <form id="bookingForm">
+        <!-- Скрытое поле с выбранным тарифом -->
+        <input type="hidden" name="tariff" id="form-tariff" value="smart">
+
+        <div class="form-group tariff-select-group">
+          <label class="form-label">Выберите тариф <span class="req">*</span></label>
+          <div class="tariff-select">
+            <label class="tariff-option active" data-tariff="smart">
+              <input type="radio" name="tariff" value="smart" checked>
+              <span class="tariff-name">Smart</span>
+              <span class="tariff-desc">Базовый курс, 3 дня, 6 отработок</span>
+            </label>
+            <label class="tariff-option" data-tariff="pro">
+              <input type="radio" name="tariff" value="pro">
+              <span class="tariff-name">Pro</span>
+              <span class="tariff-desc">Расширенный курс, 5 дней, 14 отработок</span>
+            </label>
+            <label class="tariff-option" data-tariff="vip">
+              <input type="radio" name="tariff" value="vip">
+              <span class="tariff-name">VIP</span>
+              <span class="tariff-desc">Третий тариф, 7 дней + наставничество, 16 отработок</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Имя <span class="req">*</span></label>
+          <input type="text" name="name" class="form-input" placeholder="Анастасия" required autocomplete="off">
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Телефон <span class="req">*</span></label>
+          <input type="tel" name="phone" class="form-input" placeholder="+7 (___) ___ __ __" required autocomplete="off">
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Email</label>
+          <input type="email" name="email" class="form-input" placeholder="anna@example.com" autocomplete="off">
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">Дата <span class="req">*</span></label>
+            <input type="date" name="date" class="form-input" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Время <span class="req">*</span></label>
+            <select name="time" class="form-select" required>
+              <option value="">Выберите время</option>
+            </select>
+            <p class="time-hint">Серые слоты уже забронированы</p>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Комментарий</label>
+          <textarea name="comment" class="form-textarea" rows="3" placeholder="Есть вопросы или пожелания?"></textarea>
+        </div>
+
+        <div class="form-group form-check">
+          <input type="checkbox" name="agree" class="form-checkbox" required>
+          <label class="form-check-label">
+            Я согласен на обработку персональных данных
+          </label>
+        </div>
+
+        <button type="submit" class="btn btn-submit" id="submitBtn">Отправить заявку</button>
+        <button type="button" class="btn btn-outline" id="backToTariffs">Выбрать другой тариф</button>
+      </form>
+
+      <!-- Успешная отправка -->
+      <div class="modal-success" id="successScreen" hidden>
+        <div class="success-icon">✅</div>
+        <h3 class="success-title">Заявка принята!</h3>
+        <p class="success-desc">Спасибо за запись. Я свяжусь с вами по указанному телефону, чтобы подтвердить дату и тариф.</p>
+        <div class="booked-table-section" id="bookedTableSection">
+          <h3 class="booked-title">Занятые слоты</h3>
+          <table class="booked-table">
+            <thead>
+              <tr><th>Дата</th><th>Время</th><th>Тариф</th></tr>
+            </thead>
+            <tbody id="bookedTableBody"></tbody>
+          </table>
+        </div>
+        <button class="btn btn-outline" id="closeSuccess">Записать ещё одного</button>
+        <p class="success-quick">Или напишите мне: <a href="https://t.me/+79279981061" target="_blank" rel="noopener">Telegram</a></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="tariff.js?v=4"></script>
+</body>
+</html>

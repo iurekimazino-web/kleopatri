@@ -1,0 +1,350 @@
+/* Intro/Landing page — Irina Kleopatra makeup courses */
+
+:root {
+  --bg: #ffffff;
+  --ink: #111827;
+  --muted: #4b5563;
+  --line: #e5e7eb;
+  --accent: #7c3aed;
+  --accent-bg: #f3e8ff;
+  --radius: 24px;
+  --error: #ef4444;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Sego UI", Roboto, sans-serif;
+  background: #f8fafc;
+  color: var(--ink);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+.container {
+  width: 100%;
+  max-width: 430px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  position: relative;
+  background: var(--bg);
+  padding: 60px 24px 40px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 0%, var(--accent-bg), transparent 60%);
+  z-index: 0;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-badge {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  background: var(--accent-bg);
+  padding: 6px 16px;
+  border-radius: 999px;
+  margin-bottom: 20px;
+}
+
+.hero-title {
+  font-size: 34px;
+  font-weight: 900;
+  line-height: 1.15;
+  margin-bottom: 18px;
+  letter-spacing: -0.02em;
+}
+
+.hero-desc {
+  font-size: 17px;
+  color: var(--muted);
+  margin-bottom: 30px;
+  max-width: 380px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero-btn {
+  display: inline-block;
+  padding: 14px 32px;
+  font-size: 16px;
+  font-weight: 800;
+  color: #fff;
+  background: var(--accent);
+  border: none;
+  border-radius: 14px;
+  text-decoration: none;
+  box-shadow: 0 10px 15px -3px rgba(124, 58, 237, 0.35);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.hero-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 20px -4px rgba(124, 58, 237, 0.45);
+}
+
+/* ---------- About ---------- */
+.about {
+  padding: 60px 24px 40px;
+  background: #ffffff;
+}
+
+.section-title {
+  font-size: 26px;
+  font-weight: 900;
+  text-align: center;
+  margin-bottom: 32px;
+  letter-spacing: -0.01em;
+}
+
+/* ---------- About photo ---------- */
+.about-photo {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.about-img {
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  border-radius: 16px;
+  display: block;
+  margin: 0 auto;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1),
+              0 8px 10px -6px rgba(0, 0, 0, 0.1);
+  object-fit: cover;
+}
+
+.about-grid {
+  display: grid;
+  gap: 20px;
+}
+
+.about-card {
+  background: #f8fafc;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 24px;
+  text-align: center;
+}
+
+.about-icon {
+  font-size: 36px;
+  margin-bottom: 14px;
+  display: block;
+}
+
+.about-card h3 {
+  font-size: 18px;
+  font-weight: 800;
+  margin-bottom: 10px;
+  color: var(--ink);
+}
+
+.about-card p {
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.55;
+}
+
+/* ---------- CTA ---------- */
+.cta {
+  padding: 50px 24px;
+  background: var(--accent-bg);
+  text-align: center;
+}
+
+.cta .section-title {
+  color: var(--ink);
+}
+
+.cta-desc {
+  font-size: 16px;
+  color: var(--muted);
+  margin-bottom: 24px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 32px;
+  font-size: 16px;
+  font-weight: 800;
+  border-radius: 14px;
+  text-decoration: none;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  font-family: inherit;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-primary {
+  color: #fff;
+  background: var(--accent);
+  box-shadow: 0 10px 15px -3px rgba(124, 58, 237, 0.35);
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+}
+
+.btn-outline {
+  color: var(--accent);
+  background: transparent;
+  border: 2px solid var(--accent);
+}
+
+.btn-outline:hover {
+  background: var(--accent-bg);
+}
+
+/* ---------- Contacts ---------- */
+.contacts {
+  padding: 60px 24px 40px;
+  background: #ffffff;
+}
+
+.contacts-card {
+  background: #f1f5f9;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 32px 24px;
+  text-align: center;
+}
+
+.contacts-title {
+  font-size: 20px;
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+.contacts-text {
+  font-size: 15px;
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+
+.contacts-social {
+  margin-top: 16px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.contacts-label {
+  font-weight: 700;
+  color: var(--ink);
+  margin-right: 6px;
+}
+
+.contacts-link {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 800;
+}
+
+.contacts-link:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Footer ---------- */
+.footer {
+  padding: 24px;
+  background: #f8fafc;
+  border-top: 1px solid var(--line);
+  text-align: center;
+}
+
+.footer p {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* ---------- Validation ---------- */
+input.error,
+select.error,
+textarea.error,
+.form-input.error,
+.form-select.error,
+.form-textarea.error {
+  border-color: var(--error);
+  box-shadow: 0 0 0 4px rgba(239, 68, 68, 0.1);
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 28px;
+  }
+
+  .hero-desc {
+    font-size: 15px;
+  }
+
+  .about-card {
+    padding: 20px 16px;
+  }
+
+  .contacts-card {
+    padding: 24px 16px;
+  }
+}
+
+@media (min-width: 768px) {
+  .container {
+    max-width: 768px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f172a;
+    --ink: #f1f5f9;
+    --muted: #94a3b8;
+    --line: #334155;
+  }
+
+  .about {
+    background: #0f172a;
+  }
+
+  .contacts {
+    background: #0f172a;
+  }
+
+  .about-card {
+    background: #1e293b;
+    border-color: var(--line);
+  }
+
+  .contacts-card {
+    background: #1e293b;
+    border-color: var(--line);
+  }
+
+  .footer {
+    background: #0f172a;
+    border-top-color: var(--line);
+  }
+}
